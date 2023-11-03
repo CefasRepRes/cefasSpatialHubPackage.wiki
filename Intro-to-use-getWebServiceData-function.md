@@ -30,14 +30,17 @@ ly = 8
 To choose if the data is obtained as a SF spatial object or a data frame has to be defined in the **spatial_layer** paramter. 
 By default it is TRUE and will return the data as a SF spatial object , change to FALSE if only the data frame is required
 
-```r spatial_layer = TRUE ```
+```r 
+spatial_layer = TRUE 
+```
 
 ### Filter your data 
 
 The data fetched can be filtered using a SQL clause in **where_clause** parameter with the following format: 
 
 ```sql 
-ft_lyear in ( 2019, 2020 ) ```
+ft_lyear in ( 2019, 2020 ) 
+```
 
 Otherwise if not WHERE parameter is provided will get all the records in the dataset ( which could delay the response)
 
