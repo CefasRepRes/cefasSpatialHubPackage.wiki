@@ -36,7 +36,8 @@ By default it is TRUE and will return the data as a SF spatial object , change t
 
 The data fetched can be filtered using a SQL clause in **where_clause** parameter with the following format: 
 
-```sql ft_lyear in ( 2019, 2020 ) ```
+```sql 
+ft_lyear in ( 2019, 2020 ) ```
 
 Otherwise if not WHERE parameter is provided will get all the records in the dataset ( which could delay the response)
 
@@ -62,7 +63,9 @@ output_fields = 'english_name'
 
 To give a first view into the data you can limit the numebr of records fetched. Otherwise the default value will retrieve all records
 
-```r  n_records = 10 ```
+```r  
+n_records = 10 
+```
 
 ### Get only the API string to open in other software (e.g QGIS )
 
