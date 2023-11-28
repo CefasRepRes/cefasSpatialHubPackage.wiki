@@ -94,6 +94,33 @@ For example in QGIS . see example 5
   
 
 ```
+### 1.1 Get the 15 first records as a SPATIAL LAYER from a restricted resource in AGE using a TOKEN
+
+
+```r
+
+##restricted layer API url
+
+url_l = "https://giserver.cefas.co.uk/server/rest/services/Hosted/UKHO_Wind_Farm_Cables_in_UK_EEZ/FeatureServer/"
+ly = 0 
+
+
+  token_str = getAGEToken ()
+  
+  cables =     getWebServiceData ( web_service=   url_l,
+                                         layer_index = ly ,
+                                         #where_clause = where_query,
+                                         output_fields = "*",
+                                         n_records = 15,
+                                         spatial_layer = T, 
+                                         return_api = F, 
+                                         token_str = token_str
+  )
+  
+```
+
+
+
 
 
 ### 2. Get all records as a DATA.FRAME
